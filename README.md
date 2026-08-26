@@ -1,72 +1,35 @@
-# Project Title
+# SIH26032 - Smart Procurement System
 
-A brief, one-sentence description of what this project does and who it is for.
+A software solution for the **Ministry of Consumer Affairs, Food & Public Distribution** to eliminate long waiting times and uncertainty in farmer procurement schedules.
 
 ## 🚀 Features
+* **Smart Scheduling**: Dynamic appointment booking for farmers to prevent long queues.
+* **Live Notifications**: Automated updates regarding procurement schedules and token status.
+* **Real-time Tracker**: Transparent status tracking for procurement center availability.
 
-* **Feature 1**: Description of a core feature.
-* **Feature 2**: Description of another useful capability.
-* **Feature 3**: Highlights a specific performance benefit or tool.
+## 🛠️ Setup & Installation
 
-## 🛠️ Tech Stack
-
-* **Frontend / Backend**: e.g., React, Node.js, Python
-* **Database**: e.g., PostgreSQL, MongoDB
-* **Tools**: e.g., Docker, Git
-
-## 📦 Installation
-
-Provide step-by-step instructions on how to get a development environment running.
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com
-   ```
-
-2. **Navigate to the project directory:**
-   ```bash
-   cd project-name
-   ```
-
-3. **Install dependencies:**
-   ```bash
-   npm install  # Or pip install -r requirements.txt
-   ```
-
-4. **Set up environment variables:**
-   Create a `.env` file in the root directory and add your keys:
-   ```env
-   PORT=3000
-   API_KEY=your_secret_key_here
-   ```
-
-## 💻 Usage
-
-Show examples of how to run and use the project.
-
+### 1. Clone the project
 ```bash
-# Start the development server
-npm start  # Or python main.py
+git clone https://github.com
+cd sih26032
 ```
 
-Provide a quick code snippet or explanation of how to interact with the app once it is running:
-```javascript
-// Example code snippet showing how to use a core function
-const result = myFunction('input-data');
-console.log(result);
+### 2. Install dependencies
+```bash
+# For Node.js backend/frontend
+npm install
+
+# For Python backend (alternative)
+pip install -r requirements.txt
 ```
 
-## 🤝 Contributing
+### 3. Run the development environment
+```bash
+npm run dev # or python main.py
+```
 
-Contributions are welcome! Please follow these steps to contribute:
-
-1. Fork the project.
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`).
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`).
-4. Push to the branch (`git push origin feature/AmazingFeature`).
-5. Open a Pull Request.
-
-## 📄 License
-
-Distributed under the **MIT License**. See `LICENSE` for more information.
-
+## 📋 Problem Statement Reference
+* **ID**: SIH26032
+* **Category**: Software
+* **Theme**: Heritage & Culture
