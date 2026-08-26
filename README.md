@@ -1,7 +1,18 @@
 # SIH26032 - Smart Procurement System
 
 A software solution for the **Ministry of Consumer Affairs, Food & Public Distribution** to eliminate long waiting times and uncertainty in farmer procurement schedules.
+## 🛠️ Tech Stack
 
+- **Programming Language:** Python
+- **Frontend:** HTML, CSS
+- **Backend:** Python
+- **Database:** SQLite
+- **Development Tool:** VS Code
+
+## 🚀 Features
+
+- **Smart Scheduling:** Dynamic appointment booking for farmers to prevent long queues.
+- **Live Notifications:** Automated updates for farmers.
 ## 🚀 Features
 * **Smart Scheduling**: Dynamic appointment booking for farmers to prevent long queues.
 * **Live Notifications**: Automated updates regarding procurement schedules and token status.
@@ -11,8 +22,7 @@ A software solution for the **Ministry of Consumer Affairs, Food & Public Distri
 
 ### 1. Clone the project
 ```bash
-git clone https://github.com
-cd sih26032
+https://github.com/anubhabmaity2022-spec/Project1.git
 ```
 
 ### 2. Install dependencies
