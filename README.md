@@ -9,10 +9,7 @@ A software solution for the **Ministry of Consumer Affairs, Food & Public Distri
 - **Database:** SQLite
 - **Development Tool:** VS Code
 
-## 🚀 Features
 
-- **Smart Scheduling:** Dynamic appointment booking for farmers to prevent long queues.
-- **Live Notifications:** Automated updates for farmers.
 ## 🚀 Features
 * **Smart Scheduling**: Dynamic appointment booking for farmers to prevent long queues.
 * **Live Notifications**: Automated updates regarding procurement schedules and token status.
