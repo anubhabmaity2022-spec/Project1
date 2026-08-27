@@ -24,8 +24,6 @@ https://github.com/anubhabmaity2022-spec/Project1.git
 
 ### 2. Install dependencies
 ```bash
-# For Node.js backend/frontend
-npm install
 
 # For Python backend (alternative)
 pip install -r requirements.txt
@@ -33,7 +31,7 @@ pip install -r requirements.txt
 
 ### 3. Run the development environment
 ```bash
-npm run dev # or python main.py
+ python main.py
 ```
 
 ## 📋 Problem Statement Reference
